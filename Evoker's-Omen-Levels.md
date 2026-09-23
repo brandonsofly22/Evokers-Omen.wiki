@@ -2,6 +2,8 @@
 
 Evoker's Omen has five levels. Higher levels increase the number of Evokers that appear during the custom raid and improve the Emerald rewards dropped by raid Evokers.
 
+<img width="1536" height="1024" alt="6726c91d-b9f1-434b-b019-4f179d9bf414" src="https://github.com/user-attachments/assets/a55fa323-1b54-47a7-a5d6-74e661b2f554" />
+
 ## Level Comparison
 
 | Omen Level | Extra Evokers | Emerald Drop |
@@ -51,6 +53,8 @@ All five Evoker's Omen items stack up to **64**.
 ## Creative Inventory
 
 Evoker's Omen I–V can be found in the **Food & Drinks** tab of the Creative inventory.
+
+<img width="1917" height="1078" alt="0a0c8312-d785-4fb2-8b94-53ef87aafe2f" src="https://github.com/user-attachments/assets/07449d2a-86db-4902-a64e-95499c2c5c66" />
 
 ---
 
