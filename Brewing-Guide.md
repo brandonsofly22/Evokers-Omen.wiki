@@ -2,6 +2,8 @@
 
 Evoker's Omen uses a five-level brewing progression. Each level requires increasingly valuable ingredients as the power of the resulting Evoker raid increases.
 
+<img width="1226" height="1283" alt="72c7fd91-89ee-4f3d-8aab-b95e0ade0812" src="https://github.com/user-attachments/assets/07f105ef-abd5-4f90-814d-7637487c94e9" />
+
 ## Evoker's Omen I
 
 1. Start with an **Awkward Potion**.
