@@ -2,9 +2,15 @@
 
 Evoker's Omen adds its own custom raid system while keeping vanilla raids unchanged.
 
+<img width="893" height="887" alt="Evoker Omen Effect" src="https://github.com/user-attachments/assets/a95b4ebe-ea52-42e2-89bb-57622c1e9fee" />
+
 ## Starting an Evoker Raid
 
 Drink any **Evoker's Omen I–V**.
+
+<img width="1917" height="1078" alt="Screenshot 2026-09-23 093626" src="https://github.com/user-attachments/assets/70318ecd-3e5c-4d04-8b31-3cb7532371b9" />
+<img width="307" height="207" alt="Screenshot 2026-09-23 093415" src="https://github.com/user-attachments/assets/f9bbfe94-f7ad-449b-9bd1-6a84f25a794f" />
+
 
 This applies the **Evoker's Omen** effect.
 
