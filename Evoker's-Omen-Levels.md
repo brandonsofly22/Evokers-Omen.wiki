@@ -2,7 +2,7 @@
 
 Evoker's Omen has five levels. Higher levels increase the number of Evokers that appear during the custom raid and improve the Emerald rewards dropped by raid Evokers.
 
-<img width="1536" height="1024" alt="6726c91d-b9f1-434b-b019-4f179d9bf414" src="https://github.com/user-attachments/assets/a55fa323-1b54-47a7-a5d6-74e661b2f554" />
+<img width="1536" height="1024" alt="Evokers_Omen_Gallery" src="https://github.com/user-attachments/assets/b44185bf-0a13-483c-b538-d64b0c9ee1e7" />
 
 ## Level Comparison
 
